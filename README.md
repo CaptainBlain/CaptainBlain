@@ -1,28 +1,21 @@
-### Hello 👋
-- 💻 I've been a mobile developer for 8 years, using mostly Swift & Kotlin.
-- 🔭 I'm currently working on a mobile architecture and design pattern series.
-- 📙 I'm learning all about SwiftUI.
-- 🏴‍☠️ In my spare time I'm building a pirate game in Unity.
+# Blain Ellis
 
+Senior mobile engineer in the UK. 10+ years building and shipping iOS and Android apps, now also Flutter, web and AI integrations. Founder of [Brass Lantern Studios](https://brasslanternstudios.com).
 
-<!--
-**CaptainBlain/CaptainBlain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I build
+- Native iOS: Swift, SwiftUI, UIKit
+- Native Android: Kotlin, Jetpack Compose
+- Flutter apps, including taking over and stabilising existing codebases
+- Web and backends: TypeScript, React, Next.js, Node, NestJS, PostgreSQL, Firebase
+- AI features with the Claude and OpenAI APIs
+- Release engineering: Fastlane, CI, App Store Connect, Google Play Console
 
-Here are some ideas to get you started:
+## Shipped
+- **Little Wins**: toddler activities app, native SwiftUI and Kotlin, subscriptions. App Store and Google Play.
+- **Recipe Developer**: AI recipe capture from videos, links, voice and photos. App Store and Google Play.
+- **Battle Boats**: real-time naval strategy game in Godot, online play and in-app purchases. App Store and Google Play.
+- **Pufferfish**: arcade game in Unity. App Store and Google Play.
+- Client apps for video research, construction and publishing. Most of that code lives in private repositories.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-
-- ⚡ Fun fact: ...
-💻 Currently working on my project Strife In order to learn a bunch of new tech
-🎓 Currently learning Blazor, Terraform and many different frontend things to round off my full-stack skills.
-💬 Ask me anything here
-🖤 I'm a Senior Software Engineer @ASOS
-💜 I was previously a Tech Lead @Purplebricks
-💚 In my personal time I'm building Powered4TV!
--->
+## On this profile
+Pinned below: a macOS screen-capture proof of concept (Swift, SwiftUI, Metal), an iOS architecture series (the same app in MVC, MVVM and SwiftUI), and small tools. New Flutter, Swift and Kotlin showcase projects are on the way.
